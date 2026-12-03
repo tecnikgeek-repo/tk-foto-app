@@ -284,6 +284,8 @@ const configFoto = ConfigTk(
   accento: accento,
   accentoScuro: accentoScuro,
   simbolo: simboloFoto,
+  logoOriginale: logoIcona,
+  avvioColorato: true,
   manifestUrl: manifestFoto,
   scuro: true,
   eccezioneLicenza: 'Google ML Kit Subject Segmentation, Google Play Services',

@@ -2,7 +2,7 @@ name: tkfoto
 description: "tk-foto per Android e iPhone: scontorna e prepara le foto dei prodotti, software libero AGPL-3.0."
 publish_to: 'none'
 
-version: 2.3.11+44
+version: 2.3.12+45
 
 environment:
   sdk: ^3.13.0
@@ -44,6 +44,7 @@ flutter:
         - asset: assets/font/PlusJakartaSans-800.ttf
           weight: 800
   assets:
+    - assets/icona.png
     # testo della licenza dell'app (pagina Licenze e codice sorgente)
     - assets/licenze/COPYING-AGPL-3.0.txt
     # foto di prova della vetrina prima/dopo in home (Canva: flacone sul bancone e il suo ritaglio)

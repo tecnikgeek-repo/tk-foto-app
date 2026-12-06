@@ -42,7 +42,7 @@ class AppFoto extends StatelessWidget {
         builder: (_, figlio) => GestureDetector(
           behavior: HitTestBehavior.translucent,
           onTap: () => FocusManager.instance.primaryFocus?.unfocus(),
-          child: figlio,
+          child: ColonnaTablet(child: figlio),
         ),
         title: 'tk-foto',
         debugShowCheckedModeBanner: false,
